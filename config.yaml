@@ -1,0 +1,49 @@
+# ============================================
+# 热点文案生成器 (Hotspot Agent) 配置文件
+# ============================================
+# 首次使用：请填写下方的 API 密钥后重新运行
+# 环境变量覆盖：HOTSPOT_LLM_API_KEY, HOTSPOT_FEISHU_APP_ID 等
+
+llm:
+  provider: deepseek
+  api_key: "sk-b02c3dad993b4fc998660989c3db912a"
+  base_url: "https://api.deepseek.com"
+  model: "deepseek-chat"
+  temperature: 0.7
+  max_tokens: 4096
+
+feishu:
+  app_id: "cli_aa8552f6c3fcdbc1"
+  app_secret: "BRXPXIKEnsJDSqSINGbVqfE3u0uJ5EBt"
+  folder_token: ""
+
+collector:
+  sources:
+    - weibo
+    - baidu
+    - zhihu
+  max_topics: 5
+  keyword_filters:
+    - "社会"
+    - "民生"
+    - "教育"
+    - "家庭"
+    - "婚姻"
+    - "就业"
+    - "房价"
+    - "医疗"
+    - "养老"
+    - "工资"
+    - "普通人"
+    - "打工人"
+    - "外卖"
+    - "加班"
+    - "裁员"
+    - "结婚"
+    - "离婚"
+    - "孩子"
+    - "父母"
+    - "外卖员"
+    - "快递员"
+    - "出租车"
+    - "农民工"
